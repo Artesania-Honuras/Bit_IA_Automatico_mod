@@ -1,0 +1,2 @@
+timestamp,symbol,timeframe,start_cash,final_value,profit,profit_pct,win_rate,profit_factor,max_drawdown_pct,sharpe,total_trades,return_pct,longs,shorts
+2026-01-03T20:50:28.307837+00:00,BTCUSD,M15,114048.08,122169.54507101582,8121.465071015817,7.121088817116269,42.44741873804971,0.0,18.542329845420365,0.009240120037581534,523,6.878967980467148,155,370

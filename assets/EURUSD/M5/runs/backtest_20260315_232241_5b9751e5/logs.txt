@@ -1,0 +1,2 @@
+[2026-03-15T23:22:41.894837+00:00] SAVE_JSON file=meta.json
+[2026-03-15T23:22:41.895950+00:00] RUN_START symbol=EURUSD timeframe=M5 run_type=backtest mode=hybrid

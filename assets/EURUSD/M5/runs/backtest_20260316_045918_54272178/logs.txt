@@ -1,0 +1,29 @@
+[2026-03-16T04:59:18.834695+00:00] SAVE_JSON file=meta.json
+[2026-03-16T04:59:18.837217+00:00] RUN_START symbol=EURUSD timeframe=M5 run_type=backtest mode=hybrid
+[2026-03-16T04:59:34.638825+00:00] SAVE_PARQUET file=features.parquet rows=25000
+[2026-03-16T05:00:21.945207+00:00] DECISION time=2025-12-04T15:25:00 final=SELL raw=ML_SHORT ml_prob=0.4781806740030419 passed=['tech_trend', 'ml', 'adx', 'volatility'] failed=[] reasons=[]
+[2026-03-16T05:00:22.906676+00:00] DECISION time=2025-12-16T10:35:00 final=SELL raw=ML_SHORT ml_prob=0.4794224644228211 passed=['tech_trend', 'ml', 'adx', 'volatility'] failed=[] reasons=[]
+[2026-03-16T05:00:23.059459+00:00] DECISION time=2025-12-17T08:55:00 final=SELL raw=ML_SHORT ml_prob=0.4792805199328614 passed=['tech_trend', 'ml', 'adx', 'volatility'] failed=[] reasons=[]
+[2026-03-16T05:00:24.302061+00:00] DECISION time=2026-01-02T08:45:00 final=SELL raw=ML_SHORT ml_prob=0.47931174272906224 passed=['tech_trend', 'ml', 'adx', 'volatility'] failed=[] reasons=[]
+[2026-03-16T05:00:26.138849+00:00] DECISION time=2026-01-20T15:10:00 final=SELL raw=ML_SHORT ml_prob=0.4776617546076542 passed=['tech_trend', 'ml', 'adx', 'volatility'] failed=[] reasons=[]
+[2026-03-16T05:00:26.672834+00:00] DECISION time=2026-01-28T09:35:00 final=SELL raw=ML_SHORT ml_prob=0.4769981603165084 passed=['tech_trend', 'ml', 'adx', 'volatility'] failed=[] reasons=[]
+[2026-03-16T05:00:26.697028+00:00] DECISION time=2026-01-28T13:45:00 final=SELL raw=ML_SHORT ml_prob=0.4768187029183933 passed=['tech_trend', 'ml', 'adx', 'volatility'] failed=[] reasons=[]
+[2026-03-16T05:00:26.923633+00:00] DECISION time=2026-01-29T15:45:00 final=SELL raw=ML_SHORT ml_prob=0.47607665236588764 passed=['tech_trend', 'ml', 'adx', 'volatility'] failed=[] reasons=[]
+[2026-03-16T05:00:27.410484+00:00] DECISION time=2026-02-03T12:40:00 final=SELL raw=ML_SHORT ml_prob=0.47917500573024724 passed=['tech_trend', 'ml', 'adx', 'volatility'] failed=[] reasons=[]
+[2026-03-16T05:00:28.963667+00:00] DECISION time=2026-02-20T10:15:00 final=SELL raw=ML_SHORT ml_prob=0.4769393674191193 passed=['tech_trend', 'ml', 'adx', 'volatility'] failed=[] reasons=[]
+[2026-03-16T05:00:29.964456+00:00] DECISION time=2026-03-03T10:55:00 final=SELL raw=ML_SHORT ml_prob=0.4780281992549191 passed=['tech_trend', 'ml', 'adx', 'volatility'] failed=[] reasons=[]
+[2026-03-16T05:00:29.977734+00:00] DECISION time=2026-03-03T12:10:00 final=SELL raw=ML_SHORT ml_prob=0.4794692530826106 passed=['tech_trend', 'ml', 'adx', 'volatility'] failed=[] reasons=[]
+[2026-03-16T05:00:29.988755+00:00] DECISION time=2026-03-03T13:00:00 final=SELL raw=ML_SHORT ml_prob=0.47848151217012985 passed=['tech_trend', 'ml', 'adx', 'volatility'] failed=[] reasons=[]
+[2026-03-16T05:00:30.145938+00:00] DECISION time=2026-03-04T14:25:00 final=SELL raw=ML_SHORT ml_prob=0.4769089549477119 passed=['tech_trend', 'ml', 'adx', 'volatility'] failed=[] reasons=[]
+[2026-03-16T05:00:30.263276+00:00] DECISION time=2026-03-05T12:35:00 final=SELL raw=ML_SHORT ml_prob=0.47646497273036625 passed=['tech_trend', 'ml', 'adx', 'volatility'] failed=[] reasons=[]
+[2026-03-16T05:00:30.269635+00:00] DECISION time=2026-03-05T13:05:00 final=SELL raw=ML_SHORT ml_prob=0.47738621128755376 passed=['tech_trend', 'ml', 'adx', 'volatility'] failed=[] reasons=[]
+[2026-03-16T05:00:30.291125+00:00] DECISION time=2026-03-05T15:50:00 final=SELL raw=ML_SHORT ml_prob=0.4790321691777928 passed=['tech_trend', 'ml', 'adx', 'volatility'] failed=[] reasons=[]
+[2026-03-16T05:00:30.741451+00:00] DECISION time=2026-03-11T12:00:00 final=SELL raw=ML_SHORT ml_prob=0.4789024469166312 passed=['tech_trend', 'ml', 'adx', 'volatility'] failed=[] reasons=[]
+[2026-03-16T05:00:30.748260+00:00] DECISION time=2026-03-11T12:15:00 final=SELL raw=ML_SHORT ml_prob=0.47908603089260593 passed=['tech_trend', 'ml', 'adx', 'volatility'] failed=[] reasons=[]
+[2026-03-16T05:00:30.792784+00:00] DECISION time=2026-03-11T15:55:00 final=SELL raw=ML_SHORT ml_prob=0.4799109244709419 passed=['tech_trend', 'ml', 'adx', 'volatility'] failed=[] reasons=[]
+[2026-03-16T05:00:31.427162+00:00] SAVE_PARQUET file=decisions.parquet rows=1917
+[2026-03-16T05:00:31.428309+00:00] DECISIONS_SAVED rows=1917 file=decisions.parquet
+[2026-03-16T05:00:31.438731+00:00] SAVE_CSV file=trades.csv rows=20
+[2026-03-16T05:00:31.442218+00:00] SAVE_JSON file=metrics.json
+[2026-03-16T05:00:31.445257+00:00] SAVE_JSON file=status.json
+[2026-03-16T05:00:31.446292+00:00] RUN_END status=OK

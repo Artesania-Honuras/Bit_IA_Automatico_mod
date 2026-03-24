@@ -1,0 +1,38 @@
+{
+  "timestamp": "2026-03-16T00:13:15.592722+00:00",
+  "symbol": "BTCUSD",
+  "timeframe": "M5",
+  "start_cash": 10000.0,
+  "final_value": 1321.7814111801904,
+  "profit": -8678.21858881981,
+  "profit_pct": -86.7821858881981,
+  "win_rate": 40.344168260038245,
+  "profit_factor": 1.1800774199413864,
+  "expectancy": 1.8858636310362282,
+  "avg_win": 30.63238131913897,
+  "avg_loss": 17.554890318289665,
+  "max_drawdown_pct": 86.83882425076179,
+  "sharpe": -0.6879101443442147,
+  "total_trades": 1046,
+  "return_pct": -202.36047123007933,
+  "longs": 0,
+  "shorts": 1046,
+  "multiagent_enabled": true,
+  "multiagent_weights": {
+    "trend": 0.1869787721297772,
+    "momentum": 0.19486570048830618,
+    "structure": 0.19133257826016004,
+    "session": 0.19133257826016004,
+    "regime": 0.04415779260143653,
+    "ml": 0.19133257826016004
+  },
+  "multiagent_gate": {
+    "min_votes": 2,
+    "min_score": 0.55,
+    "folds": 2,
+    "val_profit_factor": 1.2551760520195043,
+    "val_expectancy": 1.8071957083306671,
+    "source": "walkforward"
+  },
+  "run_id": "backtest_20260316_001225_21f273a7"
+}

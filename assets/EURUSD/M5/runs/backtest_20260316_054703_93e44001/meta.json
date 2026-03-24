@@ -1,0 +1,23 @@
+{
+  "run_id": "backtest_20260316_054703_93e44001",
+  "created_at_utc": "2026-03-16T05:47:03.694007+00:00",
+  "run_dir": "C:\\Users\\DELL\\.ipython\\Bit_IA_Automatico_mod\\assets\\EURUSD\\M5\\runs\\backtest_20260316_054703_93e44001",
+  "meta": {
+    "symbol": "EURUSD",
+    "timeframe": "M5",
+    "run_type": "backtest",
+    "horizon": 24,
+    "mode": "hybrid",
+    "model_version": null,
+    "config_hash": null,
+    "data_hash": null,
+    "notes": "profile=EURUSD__M5",
+    "extra": {
+      "asset_key": "EURUSD__M5"
+    }
+  },
+  "host": {
+    "pid": 14548,
+    "cwd": "C:\\Users\\DELL\\.ipython\\Bit_IA_Automatico_mod"
+  }
+}

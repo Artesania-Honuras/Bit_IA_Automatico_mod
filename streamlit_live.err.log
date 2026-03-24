@@ -1,0 +1,142 @@
+[I 2026-03-24 00:34:25,371] A new study created in memory with name: no-name-7ffb97db-d0b8-4f56-84ba-5fbabb505008
+[I 2026-03-24 00:34:25,382] Trial 0 finished with value: -29.04383657455514 and parameters: {'threshold': 0.45711542278779094, 'short_threshold': 0.47253350733768534, 'ml_min_confidence': 0.014765414003324739, 'sl_atr_mult': 1.9001065120053384, 'tp_atr_mult': 1.2806073311892396, 'min_adx': 12}. Best is trial 0 with value: -29.04383657455514.
+[I 2026-03-24 00:34:25,386] Trial 1 finished with value: -18.877868660638587 and parameters: {'threshold': 0.4184765346263144, 'short_threshold': 0.3741034787163591, 'ml_min_confidence': 0.024466684698841813, 'sl_atr_mult': 2.133161766034193, 'tp_atr_mult': 3.62618092733039, 'min_adx': 22}. Best is trial 1 with value: -18.877868660638587.
+[I 2026-03-24 00:34:25,388] Trial 2 finished with value: -10.0 and parameters: {'threshold': 0.49029137150404045, 'short_threshold': 0.46344683642600815, 'ml_min_confidence': 0.060584845362890945, 'sl_atr_mult': 1.9132462590508708, 'tp_atr_mult': 3.13121484500647, 'min_adx': 13}. Best is trial 2 with value: -10.0.
+[I 2026-03-24 00:34:25,392] Trial 3 finished with value: -10.0 and parameters: {'threshold': 0.483169386504385, 'short_threshold': 0.48625701165930346, 'ml_min_confidence': 0.04612922188792946, 'sl_atr_mult': 1.2496779710978894, 'tp_atr_mult': 3.340886384701684, 'min_adx': 20}. Best is trial 2 with value: -10.0.
+[I 2026-03-24 00:34:25,395] Trial 4 finished with value: -10.0 and parameters: {'threshold': 0.5035378244438654, 'short_threshold': 0.3527135602921277, 'ml_min_confidence': 0.03535834014364473, 'sl_atr_mult': 0.9832414897621871, 'tp_atr_mult': 2.0141050394102806, 'min_adx': 10}. Best is trial 2 with value: -10.0.
+[I 2026-03-24 00:34:25,398] Trial 5 finished with value: -10.0 and parameters: {'threshold': 0.47193839456239095, 'short_threshold': 0.43651863574028305, 'ml_min_confidence': 0.039770300555068534, 'sl_atr_mult': 2.0902630820041814, 'tp_atr_mult': 2.9644571391425583, 'min_adx': 20}. Best is trial 2 with value: -10.0.
+[I 2026-03-24 00:34:25,402] Trial 6 finished with value: 6.883931859896202 and parameters: {'threshold': 0.5254646217834021, 'short_threshold': 0.5771959008403044, 'ml_min_confidence': 0.030599955334361672, 'sl_atr_mult': 1.3927432026965922, 'tp_atr_mult': 3.8447343692339144, 'min_adx': 11}. Best is trial 6 with value: 6.883931859896202.
+[I 2026-03-24 00:34:25,404] Trial 7 finished with value: -10.24682898165787 and parameters: {'threshold': 0.4069678322562358, 'short_threshold': 0.5413295563861269, 'ml_min_confidence': 0.0321477956831559, 'sl_atr_mult': 2.0919176307708223, 'tp_atr_mult': 3.40927787389921, 'min_adx': 10}. Best is trial 6 with value: 6.883931859896202.
+[I 2026-03-24 00:34:25,406] Trial 8 finished with value: 11.6081647135765 and parameters: {'threshold': 0.4050260008458263, 'short_threshold': 0.4983751090007844, 'ml_min_confidence': 0.001757453814045924, 'sl_atr_mult': 1.3638910710698564, 'tp_atr_mult': 2.0823366324541124, 'min_adx': 12}. Best is trial 8 with value: 11.6081647135765.
+[I 2026-03-24 00:34:25,408] Trial 9 finished with value: -10.0 and parameters: {'threshold': 0.5137530008405602, 'short_threshold': 0.5923018678286591, 'ml_min_confidence': 0.04468945096140987, 'sl_atr_mult': 1.8471367959729748, 'tp_atr_mult': 2.9945559814810268, 'min_adx': 14}. Best is trial 8 with value: 11.6081647135765.
+[I 2026-03-24 00:34:25,434] Trial 10 finished with value: 28.160384345341143 and parameters: {'threshold': 0.4361246475289961, 'short_threshold': 0.5268480421033966, 'ml_min_confidence': 0.0034655970290831672, 'sl_atr_mult': 0.8802990951366061, 'tp_atr_mult': 2.2556889511945113, 'min_adx': 16}. Best is trial 10 with value: 28.160384345341143.
+[I 2026-03-24 00:34:25,448] Trial 11 finished with value: 28.92577290996937 and parameters: {'threshold': 0.43669247339553474, 'short_threshold': 0.5307476935247812, 'ml_min_confidence': 1.1781923241183144e-05, 'sl_atr_mult': 0.8047165550414782, 'tp_atr_mult': 2.1934314878280428, 'min_adx': 16}. Best is trial 11 with value: 28.92577290996937.
+[I 2026-03-24 00:34:25,464] Trial 12 finished with value: 28.474939656978222 and parameters: {'threshold': 0.44159395437379956, 'short_threshold': 0.5429212370095053, 'ml_min_confidence': 0.00031255251468538525, 'sl_atr_mult': 0.810567886254576, 'tp_atr_mult': 2.317801740394577, 'min_adx': 17}. Best is trial 11 with value: 28.92577290996937.
+[I 2026-03-24 00:34:25,476] Trial 13 finished with value: 69.05632282232847 and parameters: {'threshold': 0.5499642464089877, 'short_threshold': 0.5480169565139562, 'ml_min_confidence': 0.014789725298251268, 'sl_atr_mult': 0.8206180956036058, 'tp_atr_mult': 1.604902254505725, 'min_adx': 17}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,489] Trial 14 finished with value: 41.04267487277703 and parameters: {'threshold': 0.5436916540409606, 'short_threshold': 0.5747535488307722, 'ml_min_confidence': 0.017425901152550653, 'sl_atr_mult': 1.1133617816125683, 'tp_atr_mult': 1.520857892659547, 'min_adx': 15}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,506] Trial 15 finished with value: 18.70791688459267 and parameters: {'threshold': 0.5460317650097448, 'short_threshold': 0.5712242097520334, 'ml_min_confidence': 0.016071241365458573, 'sl_atr_mult': 2.431926254321378, 'tp_atr_mult': 1.3544677142128219, 'min_adx': 25}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,519] Trial 16 finished with value: 30.75574636230684 and parameters: {'threshold': 0.5497823450968021, 'short_threshold': 0.5952508297995398, 'ml_min_confidence': 0.017448652949512682, 'sl_atr_mult': 1.0838667296147126, 'tp_atr_mult': 1.6621455477474827, 'min_adx': 19}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,537] Trial 17 finished with value: -10.0 and parameters: {'threshold': 0.531611688802355, 'short_threshold': 0.4155921523959287, 'ml_min_confidence': 0.06716823275071368, 'sl_atr_mult': 1.5886296883556692, 'tp_atr_mult': 1.6870793626751517, 'min_adx': 15}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,549] Trial 18 finished with value: 63.892847019603806 and parameters: {'threshold': 0.5353489493732764, 'short_threshold': 0.5617622412162474, 'ml_min_confidence': 0.011621427939461153, 'sl_atr_mult': 1.1571631479664501, 'tp_atr_mult': 2.655765078981142, 'min_adx': 18}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,561] Trial 19 finished with value: 42.22228216621389 and parameters: {'threshold': 0.507930108417788, 'short_threshold': 0.505209733775852, 'ml_min_confidence': 0.011293577975451531, 'sl_atr_mult': 1.6113197923360092, 'tp_atr_mult': 2.591538840846372, 'min_adx': 23}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,582] Trial 20 finished with value: -4.775383350894341 and parameters: {'threshold': 0.5296204315535042, 'short_threshold': 0.5557956320112166, 'ml_min_confidence': 0.02455619835951114, 'sl_atr_mult': 1.1768360510313953, 'tp_atr_mult': 2.636789138290809, 'min_adx': 18}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,610] Trial 21 finished with value: 49.67900675768759 and parameters: {'threshold': 0.510250657956506, 'short_threshold': 0.509632466084586, 'ml_min_confidence': 0.009787767564809036, 'sl_atr_mult': 1.5800104887801716, 'tp_atr_mult': 2.6373649393534175, 'min_adx': 23}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,639] Trial 22 finished with value: 43.94091027181855 and parameters: {'threshold': 0.5167629730992112, 'short_threshold': 0.5140586744788261, 'ml_min_confidence': 0.00834940943322889, 'sl_atr_mult': 1.400430262350509, 'tp_atr_mult': 2.627594026964278, 'min_adx': 23}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,702] Trial 23 finished with value: -14.62569449583118 and parameters: {'threshold': 0.4976183577828966, 'short_threshold': 0.553991292671249, 'ml_min_confidence': 0.022836490971700624, 'sl_atr_mult': 0.9627111767465673, 'tp_atr_mult': 2.768181205108004, 'min_adx': 21}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,727] Trial 24 finished with value: -10.0 and parameters: {'threshold': 0.5345081926998088, 'short_threshold': 0.4513836032651034, 'ml_min_confidence': 0.008262902644771471, 'sl_atr_mult': 1.2808128708358761, 'tp_atr_mult': 2.387472969362123, 'min_adx': 25}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,755] Trial 25 finished with value: -10.0 and parameters: {'threshold': 0.5200714588709928, 'short_threshold': 0.5182610267873446, 'ml_min_confidence': 0.054900075465602036, 'sl_atr_mult': 1.498383159437275, 'tp_atr_mult': 2.843326852183064, 'min_adx': 19}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,769] Trial 26 finished with value: -15.75000213785399 and parameters: {'threshold': 0.5363743564847571, 'short_threshold': 0.4934333295158297, 'ml_min_confidence': 0.022291566477298595, 'sl_atr_mult': 1.729434557688881, 'tp_atr_mult': 1.886095945970133, 'min_adx': 18}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,780] Trial 27 finished with value: 17.330347137053092 and parameters: {'threshold': 0.4679178711604486, 'short_threshold': 0.5649689182652108, 'ml_min_confidence': 0.008221523244834217, 'sl_atr_mult': 1.0863927172299888, 'tp_atr_mult': 2.45674282072581, 'min_adx': 23}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,792] Trial 28 finished with value: -10.0 and parameters: {'threshold': 0.5393982059269345, 'short_threshold': 0.5422331918938491, 'ml_min_confidence': 0.07857366323764535, 'sl_atr_mult': 0.9686606837748101, 'tp_atr_mult': 3.1137793986602875, 'min_adx': 17}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,804] Trial 29 finished with value: 1.3828588037904803 and parameters: {'threshold': 0.523521641679788, 'short_threshold': 0.47521334202486765, 'ml_min_confidence': 0.01533442117191234, 'sl_atr_mult': 1.4562587746010647, 'tp_atr_mult': 1.838696924166728, 'min_adx': 21}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,815] Trial 30 finished with value: -20.83868457495314 and parameters: {'threshold': 0.49923369379877647, 'short_threshold': 0.5977847905035877, 'ml_min_confidence': 0.027381382647713306, 'sl_atr_mult': 1.7620084547011479, 'tp_atr_mult': 1.2036186709490235, 'min_adx': 24}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,827] Trial 31 finished with value: 54.75088754568813 and parameters: {'threshold': 0.5153815586735311, 'short_threshold': 0.5127121393214638, 'ml_min_confidence': 0.009846982816593755, 'sl_atr_mult': 1.2870675672515817, 'tp_atr_mult': 2.5410980464975874, 'min_adx': 23}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,839] Trial 32 finished with value: 53.93974712054624 and parameters: {'threshold': 0.5137271743505376, 'short_threshold': 0.5128177754295888, 'ml_min_confidence': 0.011987269779289066, 'sl_atr_mult': 1.2755409400331694, 'tp_atr_mult': 2.540429331020618, 'min_adx': 22}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,849] Trial 33 finished with value: 12.393635612311382 and parameters: {'threshold': 0.48738271069847244, 'short_threshold': 0.5292703174794219, 'ml_min_confidence': 0.019766594344354838, 'sl_atr_mult': 1.254017555399292, 'tp_atr_mult': 3.3540502002136843, 'min_adx': 21}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,860] Trial 34 finished with value: 24.36038041872084 and parameters: {'threshold': 0.5492400224167352, 'short_threshold': 0.4809741337246174, 'ml_min_confidence': 0.012652801744469958, 'sl_atr_mult': 1.1618109788084197, 'tp_atr_mult': 2.874399325407555, 'min_adx': 22}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,873] Trial 35 finished with value: 49.458243517391864 and parameters: {'threshold': 0.5209721808316555, 'short_threshold': 0.5557093930895115, 'ml_min_confidence': 0.006378324519567703, 'sl_atr_mult': 1.0198943337799358, 'tp_atr_mult': 3.2024135556773308, 'min_adx': 19}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,883] Trial 36 finished with value: 25.018424084073295 and parameters: {'threshold': 0.4947066799020759, 'short_threshold': 0.5193980876812716, 'ml_min_confidence': 0.028126808726604634, 'sl_atr_mult': 1.296028876827595, 'tp_atr_mult': 2.1059138461141287, 'min_adx': 20}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,896] Trial 37 finished with value: -14.999365036437178 and parameters: {'threshold': 0.4789347935363378, 'short_threshold': 0.4587429985009641, 'ml_min_confidence': 0.012881745240355092, 'sl_atr_mult': 1.2097019998151604, 'tp_atr_mult': 3.9806052910217877, 'min_adx': 22}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,907] Trial 38 finished with value: -8.018370916622713 and parameters: {'threshold': 0.46030327757531564, 'short_threshold': 0.5846406668195772, 'ml_min_confidence': 0.03508866148408601, 'sl_atr_mult': 1.501443567317609, 'tp_atr_mult': 3.6266190773853584, 'min_adx': 24}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,919] Trial 39 finished with value: -10.0 and parameters: {'threshold': 0.5393117679517349, 'short_threshold': 0.4170352246662651, 'ml_min_confidence': 0.004634384313457332, 'sl_atr_mult': 0.9088247135429863, 'tp_atr_mult': 2.490508120123116, 'min_adx': 13}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,929] Trial 40 finished with value: -10.0 and parameters: {'threshold': 0.504883634171128, 'short_threshold': 0.5388317361609958, 'ml_min_confidence': 0.041179803697120106, 'sl_atr_mult': 1.0382566920267016, 'tp_atr_mult': 1.973480626241792, 'min_adx': 16}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,940] Trial 41 finished with value: 52.43739291917917 and parameters: {'threshold': 0.5094062389798553, 'short_threshold': 0.5080812500240073, 'ml_min_confidence': 0.011316412031548581, 'sl_atr_mult': 1.3815849405201734, 'tp_atr_mult': 2.7371528624183883, 'min_adx': 22}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,950] Trial 42 finished with value: 3.9754532002502314 and parameters: {'threshold': 0.5245087216263099, 'short_threshold': 0.49129943281033817, 'ml_min_confidence': 0.02005999840441442, 'sl_atr_mult': 1.3625801244120266, 'tp_atr_mult': 3.041123877767512, 'min_adx': 20}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,961] Trial 43 finished with value: 55.538464814960136 and parameters: {'threshold': 0.5137344098769886, 'short_threshold': 0.502899854049924, 'ml_min_confidence': 0.013933679989276911, 'sl_atr_mult': 1.3398057185229666, 'tp_atr_mult': 2.8010726905494643, 'min_adx': 22}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,972] Trial 44 finished with value: -10.0 and parameters: {'threshold': 0.5305613992600768, 'short_threshold': 0.4669285198275599, 'ml_min_confidence': 0.0036100233073220077, 'sl_atr_mult': 1.3295411210268964, 'tp_atr_mult': 3.1962082662525324, 'min_adx': 24}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,981] Trial 45 finished with value: 46.94500780044896 and parameters: {'threshold': 0.5139573528821317, 'short_threshold': 0.5244838032021547, 'ml_min_confidence': 0.01456237476458383, 'sl_atr_mult': 1.1448752376500595, 'tp_atr_mult': 2.201133288193408, 'min_adx': 20}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:25,992] Trial 46 finished with value: -10.0 and parameters: {'threshold': 0.5393156950367869, 'short_threshold': 0.49720136097242074, 'ml_min_confidence': 0.051269022246458525, 'sl_atr_mult': 0.8796348802488059, 'tp_atr_mult': 2.918879318079309, 'min_adx': 18}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:26,002] Trial 47 finished with value: 6.4857981622410446 and parameters: {'threshold': 0.49263097831065605, 'short_threshold': 0.5472741930455963, 'ml_min_confidence': 0.019420707819798922, 'sl_atr_mult': 1.9434147973346172, 'tp_atr_mult': 3.5963874028630647, 'min_adx': 21}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:26,011] Trial 48 finished with value: -10.0 and parameters: {'threshold': 0.54293168054226, 'short_threshold': 0.5611002995837743, 'ml_min_confidence': 0.032502086967316844, 'sl_atr_mult': 1.437476760354504, 'tp_atr_mult': 2.344581473037399, 'min_adx': 15}. Best is trial 13 with value: 69.05632282232847.
+[I 2026-03-24 00:34:26,022] Trial 49 finished with value: -10.0 and parameters: {'threshold': 0.5271143512782722, 'short_threshold': 0.3675294554286339, 'ml_min_confidence': 0.026962809295295223, 'sl_atr_mult': 1.2355777050494927, 'tp_atr_mult': 2.511077843476253, 'min_adx': 17}. Best is trial 13 with value: 69.05632282232847.
+2026-03-24 00:34:53.873 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-03-24 00:34:53.913 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-03-24 00:34:53.918 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-03-24 00:34:53.923 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-03-24 00:34:53.929 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-03-24 00:35:13.325 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-03-24 00:35:13.337 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-03-24 00:35:13.340 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-03-24 00:35:13.344 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-03-24 00:35:13.350 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+C:\Users\DELL\AppData\Roaming\Python\Python314\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+C:\Users\DELL\AppData\Roaming\Python\Python314\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+C:\Users\DELL\AppData\Roaming\Python\Python314\site-packages\sklearn\utils\validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+2026-03-24 00:35:49.366 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-03-24 00:35:49.386 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-03-24 00:35:50.527 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-03-24 00:35:51.073 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-03-24 00:35:51.083 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-03-24 00:35:51.104 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-03-24 00:35:51.153 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.

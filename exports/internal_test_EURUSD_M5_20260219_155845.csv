@@ -1,0 +1,7 @@
+test,expected,got,passed,detail,run_timestamp,symbol,timeframe,passed_total,tests_total
+health_without_training,RED,RED,True,Sin entrenamiento debe bloquear operación,2026-02-19 21:58:45 UTC,EURUSD,M5,6,6
+production_without_backtest,not_ready,not_ready,True,No hay backtest reciente para validar producción.,2026-02-19 21:58:45 UTC,EURUSD,M5,6,6
+production_wf_valid,ready,ready,True,Debe permitir LIVE con WF robusto,2026-02-19 21:58:45 UTC,EURUSD,M5,6,6
+production_wrong_symbol,not_ready,not_ready,True,Debe exigir backtest del perfil activo,2026-02-19 21:58:45 UTC,EURUSD,M5,6,6
+production_requires_wf,not_ready,not_ready,True,No debe aceptar compuerta in-sample cuando require_wf=True,2026-02-19 21:58:45 UTC,EURUSD,M5,6,6
+production_low_pf_or_folds,not_ready,not_ready,True,Debe bloquear LIVE por calidad WF insuficiente,2026-02-19 21:58:45 UTC,EURUSD,M5,6,6

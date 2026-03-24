@@ -1,0 +1,9 @@
+[2026-03-16T04:44:15.931654+00:00] SAVE_JSON file=meta.json
+[2026-03-16T04:44:15.933933+00:00] RUN_START symbol=EURUSD timeframe=M5 run_type=backtest mode=hybrid
+[2026-03-16T04:44:31.284460+00:00] SAVE_PARQUET file=features.parquet rows=25000
+[2026-03-16T04:45:11.618312+00:00] SAVE_PARQUET file=decisions.parquet rows=1819
+[2026-03-16T04:45:11.619081+00:00] DECISIONS_SAVED rows=1819 file=decisions.parquet
+[2026-03-16T04:45:11.622764+00:00] SAVE_CSV file=trades.csv rows=0
+[2026-03-16T04:45:11.626314+00:00] SAVE_JSON file=metrics.json
+[2026-03-16T04:45:11.630366+00:00] SAVE_JSON file=status.json
+[2026-03-16T04:45:11.631502+00:00] RUN_END status=OK

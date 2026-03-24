@@ -1,0 +1,23 @@
+{
+  "run_id": "backtest_20260316_001225_21f273a7",
+  "created_at_utc": "2026-03-16T00:12:25.852146+00:00",
+  "run_dir": "C:\\Users\\DELL\\.ipython\\Bit_IA_Automatico_mod\\assets\\BTCUSD\\M5\\runs\\backtest_20260316_001225_21f273a7",
+  "meta": {
+    "symbol": "BTCUSD",
+    "timeframe": "M5",
+    "run_type": "backtest",
+    "horizon": 96,
+    "mode": "hybrid",
+    "model_version": null,
+    "config_hash": null,
+    "data_hash": null,
+    "notes": "profile=BTCUSD__M5",
+    "extra": {
+      "asset_key": "BTCUSD__M5"
+    }
+  },
+  "host": {
+    "pid": 14548,
+    "cwd": "C:\\Users\\DELL\\.ipython\\Bit_IA_Automatico_mod"
+  }
+}

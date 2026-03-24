@@ -1,0 +1,2 @@
+timestamp,symbol,timeframe,start_cash,final_value,profit,profit_pct,win_rate,profit_factor,max_drawdown_pct,sharpe,total_trades,return_pct,longs,shorts
+2026-01-03T20:08:21.483257+00:00,EURUSD,M15,114048.08,114042.40327934425,-5.676720655756071,-0.0049774802484672,47.42268041237113,0.0,0.013617845436788902,-9.470743105460489,97,-0.004977604129128117,48,50

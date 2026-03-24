@@ -1,0 +1,39 @@
+symbol: BTCUSD
+timeframe: M5
+
+data:
+  history_days: 365
+  spread_mode: dynamic
+
+labeling:
+  horizons: [48, 96, 288]
+  target_type: return_binary
+  target_threshold: 0.0
+
+ml:
+  enabled: true
+  model: lightgbm
+  calibration: true
+  thresholds:
+    long: 0.55
+    short: 0.45
+
+strategy:
+  mode: research_minimal
+  gates_enabled:
+    - regime_volatility
+  risk_pct: 0.001
+  sl_atr: 2.0
+  tp_atr: 3.0
+  time_stop_bars: 96
+
+backtest:
+  worst_case_intrabar: true
+  commission_per_lot: 0.0
+  slippage_points: 0.0
+
+validation:
+  min_trades: 200
+  min_pf_oos: 1.2
+  max_dd: 0.15
+  stress_costs_multiplier: 1.3

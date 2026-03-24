@@ -1,0 +1,2 @@
+timestamp,symbol,timeframe,start_cash,final_value,profit,profit_pct,win_rate,profit_factor,expectancy,avg_win,avg_loss,max_drawdown_pct,sharpe,total_trades,return_pct,longs,shorts
+2026-02-19T20:14:47.151987+00:00,EURUSD,M5,10000.0,10000.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0.0,938,0

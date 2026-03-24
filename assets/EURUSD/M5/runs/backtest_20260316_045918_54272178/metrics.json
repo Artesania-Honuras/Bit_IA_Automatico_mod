@@ -1,0 +1,38 @@
+{
+  "timestamp": "2026-03-16T05:00:31.352162+00:00",
+  "symbol": "EURUSD",
+  "timeframe": "M5",
+  "start_cash": 10000.0,
+  "final_value": 9999.992529019775,
+  "profit": -0.007470980224752566,
+  "profit_pct": -7.470980224752566e-05,
+  "win_rate": 45.0,
+  "profit_factor": 1.584894291747064,
+  "expectancy": 7.162341840132895e-05,
+  "avg_win": 0.00043128608814503285,
+  "avg_loss": 0.0002226460386617015,
+  "max_drawdown_pct": 0.00011103270475168602,
+  "sharpe": 0.0,
+  "total_trades": 20,
+  "return_pct": -7.470983015245237e-05,
+  "longs": 0,
+  "shorts": 20,
+  "multiagent_enabled": true,
+  "multiagent_weights": {
+    "trend": 0.1805897084883059,
+    "momentum": 0.1771103018188376,
+    "structure": 0.20842279643532394,
+    "session": 0.20842279643532394,
+    "regime": 0.017031600386884595,
+    "ml": 0.20842279643532394
+  },
+  "multiagent_gate": {
+    "min_votes": 3,
+    "min_score": 0.6,
+    "folds": 0,
+    "val_profit_factor": 0.0,
+    "val_expectancy": 0.0,
+    "source": "profile"
+  },
+  "run_id": "backtest_20260316_045918_54272178"
+}

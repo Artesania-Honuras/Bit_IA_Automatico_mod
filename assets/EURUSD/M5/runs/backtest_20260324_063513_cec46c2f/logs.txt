@@ -1,0 +1,14 @@
+[2026-03-24T06:35:13.362290+00:00] SAVE_JSON file=meta.json
+[2026-03-24T06:35:13.363718+00:00] RUN_START symbol=EURUSD timeframe=M5 run_type=backtest mode=research_minimal
+[2026-03-24T06:35:21.771221+00:00] SAVE_PARQUET file=features.parquet rows=25000
+[2026-03-24T06:35:47.281640+00:00] DECISION time=2026-01-29T15:45:00 final=SELL raw=ML_SHORT ml_prob=0.46774913592677225 passed=['tech_trend', 'ml', 'adx', 'volatility'] failed=[] reasons=[]
+[2026-03-24T06:35:47.323471+00:00] DECISION time=2026-01-30T12:00:00 final=SELL raw=ML_SHORT ml_prob=0.46453485766554387 passed=['tech_trend', 'ml', 'adx', 'volatility'] failed=[] reasons=[]
+[2026-03-24T06:35:47.340534+00:00] DECISION time=2026-01-30T15:45:00 final=SELL raw=ML_SHORT ml_prob=0.4683617739463269 passed=['tech_trend', 'ml', 'adx', 'volatility'] failed=[] reasons=[]
+[2026-03-24T06:35:47.381254+00:00] DECISION time=2026-02-02T08:05:00 final=SELL raw=ML_SHORT ml_prob=0.46980006997531837 passed=['tech_trend', 'ml', 'adx', 'volatility'] failed=[] reasons=[]
+[2026-03-24T06:35:47.734663+00:00] DECISION time=2026-02-11T15:45:00 final=SELL raw=ML_SHORT ml_prob=0.4659937097099982 passed=['tech_trend', 'ml', 'adx', 'volatility'] failed=[] reasons=[]
+[2026-03-24T06:35:49.533627+00:00] SAVE_PARQUET file=decisions.parquet rows=1950
+[2026-03-24T06:35:49.534477+00:00] DECISIONS_SAVED rows=1950 file=decisions.parquet
+[2026-03-24T06:35:49.545671+00:00] SAVE_CSV file=trades.csv rows=5
+[2026-03-24T06:35:49.548766+00:00] SAVE_JSON file=metrics.json
+[2026-03-24T06:35:49.551698+00:00] SAVE_JSON file=status.json
+[2026-03-24T06:35:49.552601+00:00] RUN_END status=OK
